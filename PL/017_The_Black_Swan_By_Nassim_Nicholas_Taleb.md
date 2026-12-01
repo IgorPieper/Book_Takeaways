@@ -1,4 +1,4 @@
-# 17. The Black Swan
+# 17. Czarny Łabądź
 
 ---
 
