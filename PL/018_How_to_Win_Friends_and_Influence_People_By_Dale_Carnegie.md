@@ -1,8 +1,8 @@
-# 18. How to Win Friends and Influence People
+# 18. Jak zdobyć przyjaciół i zjednać sobie ludzi
 
 ---
 
-Książka: „How to Win Friends and Influence People” autorstwa Dale'a Carnegiego
+Książka: „How to Win Friends and Influence People” ("Jak zdobyć przyjaciół i zjednać sobie ludzi") autorstwa Dale'a Carnegiego
 
 ## Zrozum ludzką naturę
 
