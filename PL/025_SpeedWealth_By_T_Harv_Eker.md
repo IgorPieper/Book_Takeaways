@@ -1,4 +1,4 @@
-# 025. Wealth Creation & Business Scaling
+# 025. Tworzenie dobrobytu i skalowanie biznesu
 
 ---
 
