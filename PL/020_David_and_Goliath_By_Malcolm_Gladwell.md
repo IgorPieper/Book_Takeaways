@@ -1,4 +1,4 @@
-# 20. The Underdog Advantage
+# 20. Przewaga słabszego
 
 ---
 
