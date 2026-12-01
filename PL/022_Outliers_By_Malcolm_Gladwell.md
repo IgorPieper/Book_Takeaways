@@ -1,4 +1,4 @@
-# 22. The Science of Success
+# 22. Psychologia sukcesu
 
 ---
 
