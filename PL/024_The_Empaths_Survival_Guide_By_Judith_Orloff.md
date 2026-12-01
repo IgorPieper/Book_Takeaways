@@ -1,4 +1,4 @@
-# 24. Empathy & Emotional Boundaries
+# 24. Empatia
 
 ---
 
