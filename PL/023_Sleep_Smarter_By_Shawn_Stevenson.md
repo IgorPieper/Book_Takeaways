@@ -1,4 +1,4 @@
-# 23. Sleep Optimization & Recovery
+# 23. Optymalizacja snu
 
 ---
 
