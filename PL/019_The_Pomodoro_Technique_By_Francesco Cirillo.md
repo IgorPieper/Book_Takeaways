@@ -1,4 +1,4 @@
-# 19. The Pomodoro Technique
+# 19. Technika Pomodoro
 
 ---
 
