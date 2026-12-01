@@ -1,4 +1,4 @@
-# 21. Understanding People & Trust
+# 21. Zrozumienie ludzi i zaufania
 
 ---
 
